@@ -1,0 +1,37 @@
+{
+  "name": "xrelaybot-mcp",
+  "version": "1.1.0",
+  "description": "Remote & stdio MCP Server for XRelayBot — connect your archived X (Twitter) long posts, AI summaries, 2T audio transcripts, and visual mindmaps directly to Claude, Cursor, Claude Code, and OpenClaw.",
+  "type": "module",
+  "bin": {
+    "xrelaybot-mcp": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wechat-numbshark/xrelaybot-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "remote-mcp",
+    "model-context-protocol",
+    "xrelaybot",
+    "twitter",
+    "x",
+    "bookmarks",
+    "knowledge-base",
+    "claude",
+    "cursor",
+    "rag"
+  ],
+  "homepage": "https://xrelaybot.com",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
